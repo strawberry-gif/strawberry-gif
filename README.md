@@ -1,61 +1,44 @@
-# Hi, I'm Cj! 
+# Hi, I'm John Mark! 👋
 
 ### Web & Mobile App Developer
 
-I'm a BSIT student passionate about building web and mobile applications. I enjoy exploring different technologies, developing practical solutions, and continuously improving my programming skills.
+I'm a BSIT student who enjoys exploring technologies and building web and mobile applications. I like turning ideas into functional solutions, experimenting with different tools, and understanding how things work behind the code.
 
-I'm also interested in **Cybersecurity** and expanding my knowledge of secure application development.
-
----
-
-### Languages & Technologies
-
-**Frontend & Mobile Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**Backend & Programming Languages**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![IndexedDB](https://img.shields.io/badge/IndexedDB-4479A1?style=flat-square)
-
-**Tools**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+I'm continuously expanding my development skills and exploring **Cybersecurity** as one of my areas of interest.
 
 ---
 
-### GitHub Statistics
+### 🛠️ Languages and Tools
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=strawberry-gif&show_icons=true&hide_border=true&theme=transparent)
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,react,flutter,php,python,java,nodejs,dart,r,mysql,postgres,firebase,github,vscode,figma&perline=9](https://skillicons.dev/icons?i=html,css,js,bootstrap,react,flutter,php,python,java,nodejs,dart,r,mysql,postgres,firebase,github,vscode,figma\&perline=9)" />
+\</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=strawberry-gif&layout=compact&hide_border=true&theme=transparent)
+**Additional Technologies**
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/REST%20API-005571?style=flat-square](https://img.shields.io/badge/REST%20API-005571?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/IndexedDB-4479A1?style=flat-square](https://img.shields.io/badge/IndexedDB-4479A1?style=flat-square)" />
+\</p>
 
 ---
 
-### Connect With Me
+### 📊 GitHub Statistics
 
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/cjzzzzzzzzz)
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=strawberry-gif&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=strawberry-gif\&show_icons=true\&hide_border=true\&theme=transparent)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=strawberry-gif&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=strawberry-gif\&layout=compact\&hide_border=true\&theme=transparent)" /> \</p>
 
 ---
 
-Learning through building, growing through challenges, and turning ideas into working solutions.
+### 🌐 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://www.facebook.com/cjzzzzzzzzz](https://www.facebook.com/cjzzzzzzzzz)">
+&#x20;   \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Learning through building, growing through challenges, and turning ideas into working solutions.\</i>
+\</p>
