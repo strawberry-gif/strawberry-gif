@@ -1,11 +1,11 @@
 
-# Hi, I'm John Mark! 👋
+# Hi, I'm Cj!
 
 ### Web & Mobile App Developer
 
-I'm a BSIT student passionate about developing web and mobile applications. I enjoy exploring different technologies, experimenting with ideas, and building practical solutions through code.
+I'm a BSIT student at Batangas State University – Malvar Campus, passionate about exploring technologies, understanding how things work, and turning ideas into functional applications.
 
-I'm also interested in **Cybersecurity** and continuously expanding my knowledge in software development.
+Beyond development, I'm interested in Cybersecurity and enjoy discovering how technology works behind the scenes. I'm always looking for opportunities to challenge myself, expand my knowledge, and become a better developer.
 
 ---
 
