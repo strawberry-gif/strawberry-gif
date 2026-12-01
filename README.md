@@ -13,8 +13,6 @@ I'm also interested in **Cybersecurity** and continuously expanding my knowledge
 ### 🛠️ Languages and Tools
 
 ![Tech Stack](https://skillicons.dev/icons?i=html,css,js,bootstrap,react,flutter,php,python,java,nodejs,dart,r,mysql,postgres,firebase,github,vscode,figma&perline=9)
-![REST API](https://img.shields.io/badge/REST_API-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![IndexedDB](https://img.shields.io/badge/IndexedDB-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 
 
