@@ -14,6 +14,7 @@ Beyond development, I'm interested in Cybersecurity and enjoy discovering how te
 
 ![Tech Stack](https://skillicons.dev/icons?i=html,css,js,bootstrap,react,flutter,php,python,java,nodejs,dart,r,mysql,postgres,sqlite,firebase,github,vscode,figma,postman,laravel,kotlin&perline=11)
 
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 
 ---
 
