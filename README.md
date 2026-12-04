@@ -12,8 +12,7 @@ Beyond development, I'm interested in Cybersecurity and enjoy discovering how te
 
 ### 🛠️ Languages and Tools
 
-![Tech Stack](https://skillicons.dev/icons?i=html,css,js,bootstrap,react,flutter,php,python,java,nodejs,dart,r,mysql,postgres,sqlite,firebase,github,vscode,figma,postman,laravel,kotlin&perline=9)
-
+![Tech Stack](https://skillicons.dev/icons?i=html,css,js,bootstrap,react,flutter,php,python,java,nodejs,dart,r,mysql,postgres,sqlite,firebase,github,vscode,figma,postman,laravel,kotlin&perline=11)
 
 
 ---
