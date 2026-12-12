@@ -8,19 +8,8 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=strawberry-gif.strawberry-gif&left_color=0D0A19&right_color=7950C9&logo=github&logoColor=white" alt="GitHub Visitors" />
 </p>
 
----
 
 
-<!-- ABOUT ME -->
-<h3 align="center">About Me</h3>
-
-<p align="center">
-  I'm a BSIT student at Batangas State University – Malvar Campus, passionate about exploring technologies, understanding how things work, and turning ideas into functional applications.
-</p>
-
-<p align="center">
-  Beyond development, I'm interested in Cybersecurity and enjoy discovering how technology works behind the scenes. I'm always looking for opportunities to challenge myself, expand my knowledge, and become a better developer.
-</p>
 
 
 ---
