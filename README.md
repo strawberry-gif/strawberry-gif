@@ -8,10 +8,6 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=strawberry-gif.strawberry-gif&left_color=0D0A19&right_color=7950C9&logo=github&logoColor=white" alt="GitHub Visitors" />
 </p>
 
-
-
-
-
 ---
 
 <h3 align="center">Connect With Me</h3>
@@ -58,7 +54,16 @@
 
 ---
 
+<!-- PURPLE HAZE CONTRIBUTION SNAKE -->
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/strawberry-gif/strawberry-gif/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
+</p>
 
+---
 
 <!-- PURPLE HAZE FOOTER -->
 <p align="center">
