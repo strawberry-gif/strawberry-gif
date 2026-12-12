@@ -69,11 +69,6 @@
 
 ---
 
-<!-- CONTRIBUTION SNAKE -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/strawberry-gif/strawberry-gif/output/github-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>
-
 
 
 <!-- PURPLE HAZE FOOTER -->
